@@ -9,30 +9,7 @@ const tools = [
     category: 'Image',
     popular: true,
   },
-  {
-    name: 'Background Remover',
-    description: 'Remove image backgrounds instantly with AI. Perfect for product photos and portraits.',
-    icon: '✂️',
-    href: '/tools/background-remover',
-    category: 'Image',
-    popular: true,
-  },
-  {
-    name: 'Image to WebP',
-    description: 'Convert PNG and JPG images to WebP format for faster loading websites.',
-    icon: '🔄',
-    href: '/tools/image-to-webp',
-    category: 'Image',
-    popular: false,
-  },
-  {
-    name: 'PDF to Text',
-    description: 'Extract text from PDF documents instantly. OCR powered for scanned documents.',
-    icon: '📄',
-    href: '/tools/pdf-to-text',
-    category: 'PDF',
-    popular: true,
-  },
+
   {
     name: 'Text to Speech',
     description: 'Convert text to natural-sounding speech. Multiple languages and voices available.',
@@ -49,14 +26,7 @@ const tools = [
     category: 'Text',
     popular: false,
   },
-  {
-    name: 'Color Palette Generator',
-    description: 'Generate beautiful color palettes from any image or color. Export as CSS, Tailwind, or JSON.',
-    icon: '🎨',
-    href: '/tools/color-palette',
-    category: 'Design',
-    popular: false,
-  },
+
   {
     name: 'JSON Formatter',
     description: 'Format, validate, and minify JSON data. Copy-paste or upload files.',
@@ -73,14 +43,7 @@ const tools = [
     category: 'Utility',
     popular: true,
   },
-  {
-    name: 'Markdown Preview',
-    description: 'Live Markdown editor with real-time preview. Export as HTML or PDF.',
-    icon: '📝',
-    href: '/tools/markdown-preview',
-    category: 'Text',
-    popular: false,
-  },
+
   {
     name: 'Password Generator',
     description: 'Generate strong random passwords with customizable options.',
@@ -179,7 +142,7 @@ const tools = [
   },
 ]
 
-const categories = ['All', 'Image', 'PDF', 'Text', 'Design', 'Developer', 'Utility']
+const categories = ['All', 'Image', 'Text', 'Design', 'Developer', 'Utility']
 
 export default function Home() {
   return (
